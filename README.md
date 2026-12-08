@@ -4,7 +4,7 @@ The public website feed for the **Reference Library** on the Lunis Partners webs
 `kb-data.json`, which the Reference Library pages read from:
 
 ```
-https://raw.githubusercontent.com/giles-code/Lunis-Knowledge-Base-Feed/main/kb-data.json
+https://raw.githubusercontent.com/Lunis-Partners/Lunis-Knowledge-Base-Feed/main/kb-data.json
 ```
 
 **Do not edit anything here.** The file is generated from the private Lunis Knowledge Base repository. On every
